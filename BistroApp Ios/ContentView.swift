@@ -1,23 +1,37 @@
-//
-//  ContentView.swift
-//  BistroApp Ios
-//
-//  Created by Harwinder Kaur on 2026-01-13.
-//
 
 import SwiftUI
+import Firebase
 
 struct ContentView: View {
+    @State private var isAuthenticated = false
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        if isAuthenticated {
+            TabView {
+                MenuView()
+                    .tabItem {
+                        Image(systemName: "house")
+                        Text("Home")
+                    }
+                OrderTrackingView()
+                    .tabItem {
+                        Image(systemName: "clock")
+                        Text("Orders")
+                    }
+                ProfileView()
+                    .tabItem {
+                        Image(systemName: "person")
+                        Text("Profile")
+                    }
+            }
+        } else {
+            OnboardingView { success in
+                isAuthenticated = success
+            }
         }
-        .padding()
     }
 }
+
 
 #Preview {
     ContentView()

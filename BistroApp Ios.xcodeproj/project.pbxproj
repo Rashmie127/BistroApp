@@ -6,43 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		7974A7342F16FCF9007859E5 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 7974A71E2F16FCF7007859E5 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 7974A7252F16FCF7007859E5;
-			remoteInfo = "BistroApp Ios";
-		};
-		7974A73E2F16FCF9007859E5 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 7974A71E2F16FCF7007859E5 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 7974A7252F16FCF7007859E5;
-			remoteInfo = "BistroApp Ios";
-		};
-/* End PBXContainerItemProxy section */
+/* Begin PBXBuildFile section */
+		7974A7B12F174B85007859E5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 7974A7B02F174B85007859E5 /* FirebaseAuth */; };
+		7974A7B32F174B85007859E5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 7974A7B22F174B85007859E5 /* FirebaseFirestore */; };
+		7974A7B52F174B85007859E5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 7974A7B42F174B85007859E5 /* FirebaseMessaging */; };
+		7974A7B72F174B85007859E5 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 7974A7B62F174B85007859E5 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		7974A7262F16FCF7007859E5 /* BistroApp Ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "BistroApp Ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		7974A7332F16FCF9007859E5 /* BistroApp IosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "BistroApp IosTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		7974A73D2F16FCF9007859E5 /* BistroApp IosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "BistroApp IosUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7974A7282F16FCF7007859E5 /* BistroApp Ios */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "BistroApp Ios";
-			sourceTree = "<group>";
-		};
-		7974A7362F16FCF9007859E5 /* BistroApp IosTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "BistroApp IosTests";
-			sourceTree = "<group>";
-		};
-		7974A7402F16FCF9007859E5 /* BistroApp IosUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "BistroApp IosUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,20 +30,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7974A7302F16FCF9007859E5 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7974A73A2F16FCF9007859E5 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				7974A7B52F174B85007859E5 /* FirebaseMessaging in Frameworks */,
+				7974A7B72F174B85007859E5 /* FirebaseStorage in Frameworks */,
+				7974A7B12F174B85007859E5 /* FirebaseAuth in Frameworks */,
+				7974A7B32F174B85007859E5 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +44,6 @@
 			isa = PBXGroup;
 			children = (
 				7974A7282F16FCF7007859E5 /* BistroApp Ios */,
-				7974A7362F16FCF9007859E5 /* BistroApp IosTests */,
-				7974A7402F16FCF9007859E5 /* BistroApp IosUITests */,
 				7974A7272F16FCF7007859E5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -86,8 +52,6 @@
 			isa = PBXGroup;
 			children = (
 				7974A7262F16FCF7007859E5 /* BistroApp Ios.app */,
-				7974A7332F16FCF9007859E5 /* BistroApp IosTests.xctest */,
-				7974A73D2F16FCF9007859E5 /* BistroApp IosUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -112,56 +76,14 @@
 			);
 			name = "BistroApp Ios";
 			packageProductDependencies = (
+				7974A7B02F174B85007859E5 /* FirebaseAuth */,
+				7974A7B22F174B85007859E5 /* FirebaseFirestore */,
+				7974A7B42F174B85007859E5 /* FirebaseMessaging */,
+				7974A7B62F174B85007859E5 /* FirebaseStorage */,
 			);
 			productName = "BistroApp Ios";
 			productReference = 7974A7262F16FCF7007859E5 /* BistroApp Ios.app */;
 			productType = "com.apple.product-type.application";
-		};
-		7974A7322F16FCF9007859E5 /* BistroApp IosTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 7974A74A2F16FCF9007859E5 /* Build configuration list for PBXNativeTarget "BistroApp IosTests" */;
-			buildPhases = (
-				7974A72F2F16FCF9007859E5 /* Sources */,
-				7974A7302F16FCF9007859E5 /* Frameworks */,
-				7974A7312F16FCF9007859E5 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				7974A7352F16FCF9007859E5 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				7974A7362F16FCF9007859E5 /* BistroApp IosTests */,
-			);
-			name = "BistroApp IosTests";
-			packageProductDependencies = (
-			);
-			productName = "BistroApp IosTests";
-			productReference = 7974A7332F16FCF9007859E5 /* BistroApp IosTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		7974A73C2F16FCF9007859E5 /* BistroApp IosUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 7974A74D2F16FCF9007859E5 /* Build configuration list for PBXNativeTarget "BistroApp IosUITests" */;
-			buildPhases = (
-				7974A7392F16FCF9007859E5 /* Sources */,
-				7974A73A2F16FCF9007859E5 /* Frameworks */,
-				7974A73B2F16FCF9007859E5 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				7974A73F2F16FCF9007859E5 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				7974A7402F16FCF9007859E5 /* BistroApp IosUITests */,
-			);
-			name = "BistroApp IosUITests";
-			packageProductDependencies = (
-			);
-			productName = "BistroApp IosUITests";
-			productReference = 7974A73D2F16FCF9007859E5 /* BistroApp IosUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -176,14 +98,6 @@
 					7974A7252F16FCF7007859E5 = {
 						CreatedOnToolsVersion = 26.2;
 					};
-					7974A7322F16FCF9007859E5 = {
-						CreatedOnToolsVersion = 26.2;
-						TestTargetID = 7974A7252F16FCF7007859E5;
-					};
-					7974A73C2F16FCF9007859E5 = {
-						CreatedOnToolsVersion = 26.2;
-						TestTargetID = 7974A7252F16FCF7007859E5;
-					};
 				};
 			};
 			buildConfigurationList = 7974A7212F16FCF7007859E5 /* Build configuration list for PBXProject "BistroApp Ios" */;
@@ -195,34 +109,21 @@
 			);
 			mainGroup = 7974A71D2F16FCF7007859E5;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7974A7272F16FCF7007859E5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				7974A7252F16FCF7007859E5 /* BistroApp Ios */,
-				7974A7322F16FCF9007859E5 /* BistroApp IosTests */,
-				7974A73C2F16FCF9007859E5 /* BistroApp IosUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		7974A7242F16FCF7007859E5 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7974A7312F16FCF9007859E5 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7974A73B2F16FCF9007859E5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -239,34 +140,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7974A72F2F16FCF9007859E5 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7974A7392F16FCF9007859E5 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		7974A7352F16FCF9007859E5 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 7974A7252F16FCF7007859E5 /* BistroApp Ios */;
-			targetProxy = 7974A7342F16FCF9007859E5 /* PBXContainerItemProxy */;
-		};
-		7974A73F2F16FCF9007859E5 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 7974A7252F16FCF7007859E5 /* BistroApp Ios */;
-			targetProxy = 7974A73E2F16FCF9007859E5 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		7974A7452F16FCF9007859E5 /* Debug */ = {
@@ -395,11 +269,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "BistroApp Ios/BistroApp Ios.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 46Q6FQMJ67;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BistroApp-Ios-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +303,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "BistroApp Ios/BistroApp Ios.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 46Q6FQMJ67;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BistroApp-Ios-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -451,90 +329,6 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		7974A74B2F16FCF9007859E5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 46Q6FQMJ67;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.harwinder.BistroApp-IosTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BistroApp Ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BistroApp Ios";
-			};
-			name = Debug;
-		};
-		7974A74C2F16FCF9007859E5 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 46Q6FQMJ67;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.harwinder.BistroApp-IosTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BistroApp Ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BistroApp Ios";
-			};
-			name = Release;
-		};
-		7974A74E2F16FCF9007859E5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 46Q6FQMJ67;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.harwinder.BistroApp-IosUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "BistroApp Ios";
-			};
-			name = Debug;
-		};
-		7974A74F2F16FCF9007859E5 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 46Q6FQMJ67;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.harwinder.BistroApp-IosUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "BistroApp Ios";
 			};
 			name = Release;
 		};
@@ -559,25 +353,41 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7974A74A2F16FCF9007859E5 /* Build configuration list for PBXNativeTarget "BistroApp IosTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				7974A74B2F16FCF9007859E5 /* Debug */,
-				7974A74C2F16FCF9007859E5 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		7974A74D2F16FCF9007859E5 /* Build configuration list for PBXNativeTarget "BistroApp IosUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				7974A74E2F16FCF9007859E5 /* Debug */,
-				7974A74F2F16FCF9007859E5 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7974A7B02F174B85007859E5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		7974A7B22F174B85007859E5 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		7974A7B42F174B85007859E5 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		7974A7B62F174B85007859E5 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7974A7AF2F174B85007859E5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7974A71E2F16FCF7007859E5 /* Project object */;
 }
